@@ -1,0 +1,51 @@
+[
+  {
+    "run_id": 1,
+    "interactions": {
+      "w_RR": 0.0
+    }
+  },
+  {
+    "run_id": 2,
+    "interactions": {
+      "w_RR": -0.5
+    }
+  },
+  {
+    "run_id": 3,
+    "interactions": {
+      "w_RR": -1.0
+    }
+  },
+  {
+    "run_id": 4,
+    "interactions": {
+      "w_RR": -1.5
+    }
+  },
+  {
+    "run_id": 5,
+    "interactions": {
+      "w_RR": -2.0
+    }
+  },
+
+    {
+    "run_id": 6,
+    "interactions": {
+      "w_RR": -2.5
+    }
+  },
+  {
+    "run_id": 7,
+    "interactions": {
+      "w_RR": -3.0
+    }
+  },
+  {
+    "run_id": 8,
+    "interactions": {
+      "w_RR": -3.5
+    }
+  }
+]

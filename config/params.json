@@ -1,0 +1,75 @@
+{
+  "simulation": {
+    "n_equilibration_steps": 10000,
+    "n_production_steps": 200000,
+    "sampling_interval": 2000,
+    "n_realizations": 1,
+    "temperature": 0.53,
+    "random_seed": 44
+  },
+
+  "lattice": {
+    "n_sites_total": 180,
+    "frac_specific": 0,
+    "shuffle_specific_sites": true,
+    "specific_site_indices": [10, 50, 60, 60]
+  },
+
+  "species": {
+    "RNAP": {
+      "activity": 1,
+      "capacity": 1
+    },
+    "TF": {
+      "activity": 0,
+      "capacity": 0
+    },
+    "Ligand": {
+      "activity": 0,
+      "capacity": 0
+    }
+  },
+
+  "interactions": {
+    "eps_RD_spec": -8.88,
+    "eps_RD_nonspec": -8.88,
+    "eps_TD": -8.88,
+    "eps_TR": -3.0,
+    "eps_TT": -2.0,
+    "eps_TL": -3.0,
+    "eps_RL": 0.0,
+    "w_RR": -1.0,
+    "w_TT": -1.0,
+    "w_TR": 0.0
+  },
+
+"looping": {
+    "enable": true,
+    "species_required": "RNAP",
+
+    "loop_restriction": false,
+    "max_loops": 1,
+
+    "loop_elasticity_k": 1.0,
+    "loop_preferred_length": 10,
+    "w_loop": -0.5,
+
+    "loop_inside_interactions": true,
+    "d_min_loop": 9,
+
+    "min_loop_length": 9
+},
+
+
+
+
+  "output": {
+    "base_dir": "results/runs",
+    "prefix": "run",
+    "save_log": true,
+    "save_occupancy": true,
+    "save_energy": true,
+    "save_config": true,
+    "save_avg_occupancy": true
+  }
+}
